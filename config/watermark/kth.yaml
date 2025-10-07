@@ -1,0 +1,11 @@
+watermark_type: "kth"
+key_len: 1
+random_shift: False
+num_shifts: None
+decode_method: "sample"
+max_new_tokens: 200
+no_repeat_ngram_size: 4
+beam_size: 4
+data_path: "data/dataset/c4_train_sample.jsonl"
+prompt_length: 30
+generation_number: 20

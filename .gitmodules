@@ -1,0 +1,9 @@
+[submodule "lm-watermarking"]
+	path = lm-watermarking
+	url = https://github.com/jwkirchenbauer/lm-watermarking/
+[submodule "watermark-learnability"]
+	path = watermark-learnability
+	url = https://github.com/yeahjack/watermark-learnability/
+[submodule "KTH watermark"]
+	path=kth_watermark
+	url=https://github.com/jthickstun/watermark

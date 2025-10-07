@@ -1,0 +1,10 @@
+watermark_type: "aar"
+k: 2
+decode_method: "sample"
+max_new_tokens: 200
+no_repeat_ngram_size: 4
+beam_size: 4
+data_path: "data/c4/jsonl/c4_en_test_20000.jsonl"
+prompt_length: 30
+generation_number: 20
+watermark_batch_size: 100

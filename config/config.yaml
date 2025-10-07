@@ -1,0 +1,32 @@
+# config.yaml
+model_path: "models/Llama-2-7b-hf"
+proxy_model_path: "models/Llama-2-7b-hf"
+model_parameter_path: "results/gpt2_finetuned.pth"
+train_data_path: "data/c4/jsonl/c4_en_train_1000000.jsonl"
+eval_data_path: "data/c4/jsonl/c4_en_validation_100000.jsonl"
+fine_tuning_path: "data/c4/jsonl/c4_es_test_20000.jsonl"
+batch_size: 8
+max_length: 256
+lr: 0.000001
+finetuning_lr: 1e-5
+output_path: "results/gpt2_finetuned01_20000.pth"
+base_log_dir: log/
+delta: 2
+loss_type: "kld" # custom, abs or mse
+delta_type: "pos_only" # pos_only or both
+use_wandb: True
+max_training_steps: 125000
+remove_dropout: False
+wandb_project: "0430_train_model"
+defaults:
+  - watermark: aar
+  - evaluation: ppl
+perturbation_aware: False
+perturbation_rho: 2
+t_layer_output_differences: False
+ft_layer_output_differences: False
+t_layer_param_differences: False
+ft_layer_param_differences: False
+further_fine_tuning: False
+hard_learning: False
+watermark_training: True

@@ -1,0 +1,32 @@
+# config.yaml
+model_path: "models/gpt2/"
+proxy_model_path: "models/gpt2/"
+model_parameter_path: "results/gpt2_finetuned.pth"
+train_data_path: "data/dataset/c4_en_train_100000.jsonl"
+eval_data_path: "data/dataset/c4_en_test_10000.jsonl"
+fine_tuning_path: "data/dataset/c4_mu_validation_20000.jsonl"
+batch_size: 8
+max_length: 512
+lr: 0.000001
+finetuning_lr: 1e-5
+output_path: "results/gpt2_finetuned01_20000.pth"
+base_log_dir: log/
+delta: 2
+loss_type: "kld" # custom, abs or mse
+delta_type: "pos_only" # pos_only or both
+use_wandb: True
+max_training_steps: 200
+remove_dropout: False
+wandb_project: "0408_Hard_Learning_en_en_mu"
+defaults:
+  - watermark: kgw
+  - evaluation: ppl
+perturbation_aware: False
+perturbation_rho: 2
+t_layer_output_differences: False
+ft_layer_output_differences: False
+t_layer_param_differences: False
+ft_layer_param_differences: False
+further_fine_tuning: True
+hard_learning: True
+test_text_from_training: True
